@@ -12,6 +12,12 @@ I've worked on many projects, my proudest work is [Fusion Engine](https://github
 - My personal hobby is running and video editing
 - I used a mixed approach of planning and manually coding the important part and using AI to help speed up the coding process on less important sections.
 
+**Stats**
+
+[![DevPhusion's GitHub stats](https://github-stats-extended.vercel.app/api?username=DevPhusion&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)](https://github.com/DevPhusion)
+
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=DevPhusion&layout=compact&hide_title=true&langs_count=4&theme=dark)](https://github.com/DevPhusion)
+
 **Contact me**
 - Discord: devphusion
 - Gmail: devphusion@gmail.com
