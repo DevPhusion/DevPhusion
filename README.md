@@ -1,4 +1,4 @@
-# Hello World! 🌏 <img src="https://emoji.slack-edge.com/T09V59WQY1E/hyper/29457a6c31434c65.gif" width="40" alt="hyper" />
+# Hello World! 🌏
 <a href="https://gitfut.com/DevPhusion">
   <img align="right" src="https://gitfut.com/DevPhusion.png" alt="My GitFut card" width="250" />
 </a>
