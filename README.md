@@ -1,23 +1,24 @@
-## Hello World! 🌏
+# Hello World! 🌏 <img src="https://emoji.slack-edge.com/T09V59WQY1E/hyper/29457a6c31434c65.gif" width="40" alt="hyper" />
+<a href="https://gitfut.com/DevPhusion">
+  <img align="right" src="https://gitfut.com/DevPhusion.png" alt="My GitFut card" width="250" />
+</a>
 
-I am a programmer in Vietnam
+I'm Phusion, a programmer from Vietnam. I mainly do physics simulation, game engines, and robotics, and I make video games on the side for fun. Come check out my projects!
+- [Fusion Engine](https://github.com/DevPhusion/FusionEngine): A custom 2D game engine designed for creating reinforcement learning environments
 
-I mainly work on physics simulation, game engine and robotics, my favourite language is C++ but I also know C# and Python. Aside from that, I also make video games as a hobby on the side, my main game engine is [Godot](https://github.com/godotengine/godot) but I also have experience working in Unity.
+### My Favorite Languages & Tools
+![Static Badge](https://img.shields.io/badge/Favorite-C%2B%2B-red)
+![Static Badge](https://img.shields.io/badge/C%23-purple)
+![Static Badge](https://img.shields.io/badge/Python-blue)
+![Static Badge](https://img.shields.io/badge/Godot-orange)
+![Static Badge](https://img.shields.io/badge/Unity-black)
 
-I've worked on many projects, my proudest work is [Fusion Engine](https://github.com/DevPhusion/FusionEngine) which I've been working on for a while.
+### About Me
+- I'm a big fan of anime and manga
+- I play gacha games (my wallet knows)
+- I like running and video editing
+- I plan and hand-code the important parts myself, then let AI speed up the less important sections
 
-**Fun facts**
-- I am a big fan of anime, manga
-- I like to play gacha games
-- My personal hobby is running and video editing
-- I used a mixed approach of planning and manually coding the important part and using AI to help speed up the coding process on less important sections.
-
-**Stats**
-
-[![DevPhusion's GitHub stats](https://github-stats-extended.vercel.app/api?username=DevPhusion&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)](https://github.com/DevPhusion)
-
-[![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=DevPhusion&layout=compact&hide_title=true&langs_count=4&theme=dark)](https://github.com/DevPhusion)
-
-**Contact me**
+### Contact Me
 - Discord: devphusion
 - Gmail: devphusion@gmail.com
