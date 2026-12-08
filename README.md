@@ -16,7 +16,7 @@ I'm Phusion, a programmer from Vietnam. I mainly do physics simulation, game eng
 
 ### About Me
 - I'm a big fan of anime and manga
-- I play gacha games (my wallet knows)
+- Gacha game slave
 - I like running and video editing
 - I plan and hand-code the important parts myself, then let AI speed up the less important sections
 
