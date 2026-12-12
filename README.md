@@ -12,7 +12,7 @@ I'm Phusion, a programmer from Vietnam. I mainly do physics simulation, game eng
 ![Static Badge](https://img.shields.io/badge/C%23-purple)
 ![Static Badge](https://img.shields.io/badge/Python-blue)
 ![Static Badge](https://img.shields.io/badge/Godot-orange)
-![Static Badge](https://img.shields.io/badge/Unity-black)
+![Static Badge](https://img.shields.io/badge/Robotics-black)
 
 ### About Me
 - I'm a big fan of anime and manga
