@@ -5,7 +5,7 @@
 
 I'm Phusion, a programmer from Vietnam. I mainly do physics simulation, game engines, and robotics, and I make video games on the side for fun. Come check out my projects!
 - [Fusion Engine](https://github.com/DevPhusion/FusionEngine): A custom 2D game engine designed for creating reinforcement learning environments.
-- [Water Robot Simulation](https://github.com/DevPhusion/WaterRobotSimulation): A simulation in gazebo sim used for testing my control algorithm for my robot for drown rescue.
+- [Water Robot Simulation](https://github.com/DevPhusion/WaterRobotSimulation): A simulation in gazebo sim used for testing my control algorithm for my robot for drowning rescue.
 
 ### My Favorite Languages & Tools
 ![Static Badge](https://img.shields.io/badge/Favorite-C%2B%2B-red)
